@@ -1,1 +1,50 @@
+###############################################
+# Task 1:
+###############################################
 
+# pin = ""
+# tries = 0
+
+# while pin != "1234" and tries < 3:
+#     pin = input("Enter the PIN code: ")
+#     tries += 1
+
+#     if pin == "1234":
+#         print("Access granted!")
+#         break
+
+#     print(f"Incorrect PIN. Remaining attempts: {3 - tries}")
+
+# if pin != "1234" and tries == 3:
+#     print("Card blocked!")
+
+
+###############################################
+# Task 2:
+###############################################
+
+# n = -1
+
+# while n <= 0:
+#     n = int(input("Enter a positive integer: "))
+
+# total = 0
+
+# for i in range(2, n + 1, 2):
+#     total += i
+
+# print(f"The sum of even numbers from 1 to {n} is: {total}")
+
+
+###############################################
+# Task 3:
+###############################################
+
+# text = input("Enter a text: ")
+
+# for character in text:
+#     if character.isdigit():
+#         continue
+#     print(character, end="")
+
+# print()
